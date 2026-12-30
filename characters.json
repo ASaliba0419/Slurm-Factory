@@ -1,0 +1,65 @@
+[
+  {
+    "Name": "Philip J. Fry",
+    "Planet": "Earth",
+    "Species": "Human",
+    "VoicedBy": "Billy West",
+    "Profession": "Delivery boy",
+    "FirstAppearance": "Space Pilot 3000",
+    "PicUrl": "https://vignette.wikia.nocookie.net/en.futurama/images/f/f2/PhilipJ.Fry.png/revision/latest?cb=20110916120042"
+  },
+  {
+    "Name": "Turanga Leela",
+    "Planet": "Earth",
+    "Species": "Mutant",
+    "VoicedBy": "Katey Sagal",
+    "Profession": "Captain of the Planet Express ship",
+    "FirstAppearance": "Space Pilot 3000",
+    "PicUrl": "https://static.wikia.nocookie.net/enfuturama/images/3/3d/Character_Leela.png/revision/latest?cb=20241027131149"
+  },
+  {
+    "Name": "Bender Bending Rodríguez",
+    "Planet": "Earth",
+    "Species": "Robot",
+    "VoicedBy": "John DiMaggio",
+    "Profession": "Planet Express crew member and former girder-bender",
+    "FirstAppearance": "Space Pilot 3000",
+    "PicUrl": "https://vignette.wikia.nocookie.net/en.futurama/images/4/43/Bender.png/revision/latest/scale-to-width-down/350?cb=20150206072725"
+  },
+  {
+    "Name": "Hubert J. Farnsworth",
+    "Planet": "Earth",
+    "Species": "Human",
+    "VoicedBy": "Billy West",
+    "Profession": "Professor and owner of Planet Express",
+    "FirstAppearance": "Space Pilot 3000",
+    "PicUrl": "https://vignette.wikia.nocookie.net/en.futurama/images/4/4e/Farnsworth.png/revision/latest?cb=20110710094500"
+  },
+  {
+    "Name": "Hermes Conrad",
+    "Planet": "Earth",
+    "Species": "Human",
+    "VoicedBy": "Phil LaMarr",
+    "Profession": "Planet Express bureaucrat",
+    "FirstAppearance": "The Series Has Landed",
+    "PicUrl": "https://static.wikia.nocookie.net/enfuturama/images/f/ff/Character_Hermes.png/revision/latest?cb=20221005104548"
+  },
+  {
+    "Name": "John A. Zoidberg",
+    "Planet": "Decapod 10",
+    "Species": "Decapodian",
+    "VoicedBy": "Billy West",
+    "Profession": "Planet Express doctor",
+    "FirstAppearance": "The Series Has Landed",
+    "PicUrl": "https://vignette.wikia.nocookie.net/en.futurama/images/4/45/Dr._John_A._Zoidberg.png/revision/latest/scale-to-width-down/327?cb=20101014052403"
+  },
+  {
+    "Name": "Amy Wong",
+    "Planet": "Mars",
+    "Species": "Human",
+    "VoicedBy": "Lauren Tom",
+    "Profession": "Planet Express intern",
+    "FirstAppearance": "The Series Has Landed",
+    "PicUrl": "https://vignette.wikia.nocookie.net/en.futurama/images/9/94/AmyWong.png/revision/latest?cb=20170123190854"
+  }
+]

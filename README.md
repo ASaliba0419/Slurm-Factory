@@ -10,7 +10,7 @@ Slurm-Factory is a Futurama API that takes a search request and returns a charac
 
 ## API and Data Sample
 
-The API I will be using is from futuramaapi.herokuapp.com/api/v2/characters
+Character data lives in `characters.json` in this repo (the original third-party API, futuramaapi.herokuapp.com, no longer works).
 
     {
         "Species": "Decapodian Monster",

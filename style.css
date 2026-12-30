@@ -135,6 +135,7 @@ form {
 .picture {
   width: 400px;
   height: 600px;
+  object-fit: contain;
 }
 
 
@@ -224,6 +225,7 @@ header {
 .picture {
   width: 200px;
   height: 350px;
+  object-fit: contain;
 }
 
 .species {

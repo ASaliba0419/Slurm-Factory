@@ -3,14 +3,15 @@ const form = document.querySelector('form')
 
 
 
+// Our own "API": a JSON file that lives next to this script
+const API_URL = 'characters.json'
+let characters = []
+
 const getAllCharacters = async () => {
   try {
-    const allCharacterURL = `https://futuramaapi.herokuapp.com/api/v2/characters`
-    const response = await axios.get(allCharacterURL)
-    const response2 = await axios.get("https://raw.githubusercontent.com/Katedam/futurama-api/master/allCharacters.json")
-    optionTags(response2.data)
-
-    return response
+    const response = await axios.get(API_URL)
+    characters = response.data
+    optionTags(characters)
   } catch (error) {
     console.error(error)
   }
@@ -20,7 +21,7 @@ getAllCharacters()
 
 function optionTags(charList) {
 
-  for (let i = 0; i < 7; i++) {
+  for (let i = 0; i < charList.length; i++) {
     let optionTag = document.createElement('option')
     
     optionTag.textContent = charList[i].Name
@@ -52,6 +53,8 @@ renderList = (render) => {
 
   let picPic = document.createElement('img')
   dataContainer.appendChild(picPic)
+  picPic.referrerPolicy = 'no-referrer'
+  picPic.alt = render[0].Name
   picPic.src = `${render[0].PicUrl}`
   picPic.classList.add('picture')
 
@@ -83,15 +86,9 @@ renderList = (render) => {
 
 
 
-const getData = async (charValue) => {
-  try {
-    const data = await axios.get(`https://futuramaapi.herokuapp.com/api/v2/characters?search=${charValue}`)
-    renderList(data.data)
-    return data
-
-  } catch (err) {
-    console.error(err)
-  }
+const getData = (charValue) => {
+  const match = characters.filter((character) => character.Name === charValue)
+  if (match.length) renderList(match)
 }
 
 // REMOVE
